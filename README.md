@@ -1,36 +1,29 @@
-# Olá, eu sou Elitoow | Hi, I'm Elitoow
+# Elito Pavi | Beyond Systems
 
-Exploro software e inteligência artificial em projetos experimentais, incluindo pesquisa em sistemas conversacionais e ferramentas digitais.
+Automotive technician and independent technology developer based in Chapecó, Brazil. I am moving into entry-level opportunities in Applied AI, agent evaluation, technical QA, game testing and technical support.
 
-I explore software and artificial intelligence through experimental projects, including conversational systems research and digital tools.
+My technology work is independent portfolio work, not corporate employment. I set project goals, review AI-assisted outputs, test behavior and document evidence, failures and limitations. Software implementation is predominantly AI-assisted; I do not claim manual authorship of every line of code.
 
-## PAVI
+Open to remote opportunities in Brazil and internationally, and to on-site roles. No foreign work authorization is claimed.
 
-A PAVI desenvolve software, interfaces e firmware; entre seus projetos está a série PAVI EMS.
+## Featured portfolios
 
-PAVI develops software, interfaces, and firmware; its projects include the PAVI EMS series.
+- [Professional portfolio — Beyond Systems](https://elitoow.github.io/beyond-systems-portfolio/): selected technology projects, case studies and four sanitized CV PDFs.
+- [Applied AI & Agent Evaluation](https://elitoow.github.io/beyond-systems-applied-ai/): five evidence-led case studies, including negative results and methodological limits.
 
-## Projetos em destaque | Featured projects
+## Selected public work
 
-### [Ester](https://github.com/Elitoow/ester)
-Pesquisa experimental sobre identidade, memória, relações e continuidade em sistemas conversacionais. O projeto está em estágio Research/Alpha; estabilidade e qualidade semântica continuam em pesquisa.
+- [ReplayLab](https://github.com/Elitoow/replaylab) — local-first regression testing and execution reporting for software and games; includes tests and documentation.
+- [Ester](https://github.com/Elitoow/ester) — experimental conversational-system research. Research/Alpha; semantic stability is not claimed.
+- [GeoForge](https://github.com/Elitoow/geoforge) — browser-based terrain and geospatial inspection prototype, with tests and format documentation. It is separate from the portfolio's restricted GIS data.
+- [FloraForge](https://github.com/Elitoow/floraforge) — public browser-based procedural vegetation toolkit; separate from the private Blender candidate described in the portfolio.
 
-Experimental research into identity, memory, relationships, and continuity in conversational systems. The project is in Research/Alpha; stability and semantic quality remain under investigation.
+## Em português
 
-### [Applied AI & Agent Evaluation Portfolio](https://elitoow.github.io/beyond-systems-applied-ai/)
-A portfolio of practical AI agent evaluation, technical QA, and evidence-led case studies, with methodological limitations documented.
+Sou técnico automotivo e desenvolvedor independente de tecnologia em Chapecó, Brasil, buscando oportunidades de entrada em Applied AI, avaliação de agentes, QA técnico, testes de jogos e suporte técnico. Os projetos de tecnologia são trabalhos independentes de portfólio, não experiência corporativa. A implementação de software é predominantemente assistida por IA; descrevo decisões, testes, evidências e limitações sem atribuir autoria manual integral do código.
 
-Portfólio de avaliação prática de agentes de IA, QA técnico e estudos de caso baseados em evidências, com limitações metodológicas documentadas.
-
-### [Varal](https://github.com/Elitoow/Varal)
-Uma rede social para compartilhar projetos inacabados, experimentos e ideias em desenvolvimento.
-
-A social network for sharing unfinished projects, experiments, and ideas in progress.
-
-## Tecnologias | Technologies
-
-Python · TypeScript
+Busco oportunidades remotas no Brasil e internacionais, além de vagas presenciais. Não alego autorização de trabalho no exterior.
 
 ---
 
-Projetos pessoais e experimentais. / Personal and experimental projects.
+[LinkedIn](https://www.linkedin.com/in/elitopavi) · [Professional portfolio](https://elitoow.github.io/beyond-systems-portfolio/) · [Applied AI portfolio](https://elitoow.github.io/beyond-systems-applied-ai/)
