@@ -17,6 +17,11 @@ Pesquisa experimental sobre identidade, memória, relações e continuidade em s
 
 Experimental research into identity, memory, relationships, and continuity in conversational systems. The project is in Research/Alpha; stability and semantic quality remain under investigation.
 
+### [Applied AI & Agent Evaluation Portfolio](https://elitoow.github.io/beyond-systems-applied-ai/)
+A portfolio of practical AI agent evaluation, technical QA, and evidence-led case studies, with methodological limitations documented.
+
+Portfólio de avaliação prática de agentes de IA, QA técnico e estudos de caso baseados em evidências, com limitações metodológicas documentadas.
+
 ### [Varal](https://github.com/Elitoow/Varal)
 Uma rede social para compartilhar projetos inacabados, experimentos e ideias em desenvolvimento.
 
