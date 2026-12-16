@@ -1,8 +1,8 @@
 # Elito Pavi | Beyond Systems
 
-Automotive technician and independent technology developer based in Chapecó, Brazil. I am moving into entry-level opportunities in Applied AI, agent evaluation, technical QA, game testing and technical support.
+**Automotive Systems Specialist & Independent AI Evaluation / Technical QA Engineer** based in Chapecó, Brazil. Focused on **LLM Evaluation (AI Evals)**, **Automated QA**, **Data Validation**, and **Embedded / Simulation Tooling** across Python, JavaScript/TypeScript, and C99/C++17.
 
-My technology work is independent portfolio work, not corporate employment. I set project goals, review AI-assisted outputs, test behavior and document evidence, failures and limitations. Software implementation is predominantly AI-assisted; I do not claim manual authorship of every line of code.
+My software projects are independent portfolio work rather than corporate employment. I architect evaluation harnesses, define acceptance rubrics, audit AI-assisted code, run automated test suites, and document evidence, negative results, and methodological limits. Software implementation is predominantly AI-assisted; my value lies in problem framing, verification rigor, schema/boundary testing, and honest empirical reporting.
 
 Open to remote opportunities in Brazil and internationally, and to on-site roles. No foreign work authorization is claimed.
 
@@ -23,7 +23,7 @@ Open to remote opportunities in Brazil and internationally, and to on-site roles
 
 ## Em português
 
-Sou técnico automotivo e desenvolvedor independente de tecnologia em Chapecó, Brasil, buscando oportunidades de entrada em Applied AI, avaliação de agentes, QA técnico, testes de jogos e suporte técnico. Os projetos de tecnologia são trabalhos independentes de portfólio, não experiência corporativa. A implementação de software é predominantemente assistida por IA; descrevo decisões, testes, evidências e limitações sem atribuir autoria manual integral do código.
+Sou técnico automotivo e especialista independente em **Avaliação de IA (AI Evals)**, **QA Técnico** e **Validação de Dados** em Chapecó, Brasil. Os projetos de tecnologia são trabalhos independentes de portfólio, não experiência corporativa. Projeto os harnesses de avaliação, defino critérios de aceite, audito código assistido por IA, executo suítes de testes automatizados e documento evidências, resultados negativos e limitações metodológicas.
 
 Busco oportunidades remotas no Brasil e internacionais, além de vagas presenciais. Não alego autorização de trabalho no exterior.
 
