@@ -22,11 +22,19 @@ Open to remote opportunities in Brazil and internationally, and to on-site roles
 - [GeoForge](https://github.com/Elitoow/geoforge) — browser-based terrain and geospatial inspection prototype, with tests and format documentation. It is separate from the portfolio's restricted GIS data.
 - [FloraForge](https://github.com/Elitoow/floraforge) — public browser-based procedural vegetation toolkit; separate from the private Blender candidate described in the portfolio.
 
+## Project history and publication
+
+Most repositories were published in November-December 2026 as part of a portfolio consolidation. Some derive from earlier private prototypes; each README states what is verified and what is not. Repository creation dates reflect publication, not the start of the work. Most code was generated with AI coding assistants under my direction; I do not claim line-by-line authorship.
+
 ## Em português
 
 Sou técnico automotivo e especialista independente em **Avaliação de IA (AI Evals)**, **QA Técnico** e **Validação de Dados** em Chapecó, Brasil. Os projetos de tecnologia são trabalhos independentes de portfólio, não experiência corporativa. Projeto os harnesses de avaliação, defino critérios de aceite, audito código assistido por IA, executo suítes de testes automatizados e documento evidências, resultados negativos e limitações metodológicas.
 
 Busco oportunidades remotas no Brasil e internacionais, além de vagas presenciais. Não alego autorização de trabalho no exterior.
+
+## Histórico e publicação
+
+A maioria dos repositórios foi publicada em novembro-dezembro de 2026 como parte de uma consolidação do portfólio. Alguns derivam de protótipos privados anteriores; cada README informa o que está verificado e o que não está. As datas de criação refletem a publicação, não o início do trabalho. A maior parte do código foi gerada com assistentes de IA sob minha direção; não reivindico autoria linha a linha.
 
 ---
 
